@@ -693,7 +693,7 @@ function SettingsPage({ learning, notifications }: { learning: Learning; notific
           <Play size={21} />
           動画の再生設定
         </h2>
-        <p>再生速度と字幕の初期設定を保存し、次の授業にも引き継ぎます。</p>
+        <p>再生速度・字幕の初期設定と画質メニューの表示を、次の授業にも引き継ぎます。</p>
         <div className="playback-preference-fields">
           <label>
             <span>標準の再生速度</span>
@@ -702,6 +702,16 @@ function SettingsPage({ learning, notifications }: { learning: Learning; notific
               onChange={(event) => updatePlayerPreferences({ rate: Number(event.currentTarget.value) })}
             >
               {PLAYBACK_RATES.map((rate) => <option key={rate} value={rate}>{rate}×</option>)}
+            </select>
+          </label>
+          <label>
+            <span>画質メニュー（YouTube標準操作）</span>
+            <select
+              value={playerPreferences.qualityMenuEnabled ? "on" : "off"}
+              onChange={(event) => updatePlayerPreferences({ qualityMenuEnabled: event.currentTarget.value === "on" })}
+            >
+              <option value="on">表示する（推奨）</option>
+              <option value="off">表示しない</option>
             </select>
           </label>
           <label>
@@ -731,6 +741,9 @@ function SettingsPage({ learning, notifications }: { learning: Learning; notific
           設定はこの端末に保存します。速度は動画が対応する倍率のみ適用されます。
           字幕ONは動画が対応する場合に適用されます。OFFはYouTube側の設定によっては表示されることがあり、完全な非表示は保証されません。
           字幕の変更は次の動画から適用されます。
+        </p>
+        <p className="small muted">
+          画質は動画の再生画面で映像内の歯車 → 画質から選択してください。選べる解像度は動画・端末・通信環境によって異なります。YouTube公式APIでは解像度の指定や固定ができないため、画質そのものはCuriveoに保存されません。画質メニューの表示設定は次に動画を開いたときに適用されます。
         </p>
       </section>
       <section className="settings-section">

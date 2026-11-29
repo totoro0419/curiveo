@@ -46,3 +46,26 @@ assert.equal(new URLSearchParams(videoHref(videoMap.get(nextId),series.id,undefi
 assert.equal(selection.ids[selection.ids.length],undefined,'Last lesson should have no further link');
 
 console.log('Watch playlist clipping controls and in-row Next Lesson routing: PASS');
+
+const preferences = await loadTs('src/lib/playback-preferences.ts');
+const player = readFileSync('src/components/YouTubePlayer.tsx', 'utf8');
+assert.equal(preferences.DEFAULT_PLAYBACK_PREFERENCES.qualityMenuEnabled, true);
+const previousWindow = globalThis.window;
+let stored = JSON.stringify({rate:1.5,captionsEnabled:true,captionLanguage:'en'});
+globalThis.window = {localStorage:{getItem:()=>stored,setItem:(_key,value)=>{stored=value;}}};
+try {
+  const migrated = preferences.readPlaybackPreferences();
+  assert.deepEqual(migrated,{rate:1.5,captionsEnabled:true,captionLanguage:'en',qualityMenuEnabled:true});
+  assert.equal(preferences.savePlaybackPreferences({...migrated,qualityMenuEnabled:false}),true);
+  assert.equal(preferences.readPlaybackPreferences().qualityMenuEnabled,false);
+  assert.equal(preferences.readPlaybackPreferences().rate,1.5);
+  assert.equal(preferences.savePlaybackPreferences({...migrated,qualityMenuEnabled:true}),true);
+  assert.equal(preferences.readPlaybackPreferences().qualityMenuEnabled,true);
+} finally {
+  if (previousWindow === undefined) delete globalThis.window;
+  else globalThis.window = previousWindow;
+}
+assert.ok(player.includes('controls: preferencesRef.current.qualityMenuEnabled ? "1" : "0"'));
+assert.ok(app.includes('画質メニュー（YouTube標準操作）'));
+assert.ok(app.includes('画質そのものはCuriveoに保存されません'));
+console.log('Native YouTube quality menu preference and migration: PASS');
