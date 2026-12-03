@@ -1,16 +1,16 @@
 {
   "summary": {
-    "total": 2322,
+    "total": 2331,
     "recorded": 2322,
     "verified": 640,
     "accepted": 2322,
-    "missing": 0,
+    "missing": 9,
     "conflicts": 0,
     "subjects": [
       {
         "id": "mathematics",
         "name": "数学",
-        "total": 1077,
+        "total": 1086,
         "recorded": 1077,
         "verified": 226,
         "accepted": 1077
@@ -74338,6 +74338,285 @@
         {
           "id": "ok-juku-modern-works-logical",
           "title": "高校国語教科書 作品解説（論理国語）"
+        }
+      ]
+    },
+    {
+      "videoId": "eIYlKiamqD4",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/eIYlKiamqD4",
+      "title": "〖共テ直前〗確率が不安な人へ。50分で基礎から条件付き確率まで完全攻略",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-probability-unit",
+          "name": "確率"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-probability",
+          "title": "オモワカ｜確率"
+        }
+      ]
+    },
+    {
+      "videoId": "yfJp4xzLqQk",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/yfJp4xzLqQk",
+      "title": "〖共テ数学〗統計は捨てなくていい。たった５３分で全パターンを完全攻略する動画。",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-statistics-unit",
+          "name": "統計的な推測"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-statistics",
+          "title": "オモワカ｜統計的な推測"
+        }
+      ]
+    },
+    {
+      "videoId": "92E9AILk1T0",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/92E9AILk1T0",
+      "title": "〖基礎編〗脱・丸暗記！？部分分数分解、なぜこの形になるか説明できますか？",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-expressions-unit",
+          "name": "式と証明"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-expressions",
+          "title": "オモワカ｜式と証明"
+        }
+      ]
+    },
+    {
+      "videoId": "aL3s-K-dIfM",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/aL3s-K-dIfM",
+      "title": "折れ線の最小値〖共通テスト頻出問題〗",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-exam-unit",
+          "name": "共通テスト数学"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-exam",
+          "title": "オモワカ｜共通テスト数学"
+        }
+      ]
+    },
+    {
+      "videoId": "-l5OWGbDsaI",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/-l5OWGbDsaI",
+      "title": "〖標準編〗受験で差がつく積分方程式。変数型と定数型を“ひとつのストーリー”で理解する〖数Ⅲの積分法が面白いほどわかる〗",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-integrals-unit",
+          "name": "積分法"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-integrals",
+          "title": "オモワカ｜積分法"
+        }
+      ]
+    },
+    {
+      "videoId": "5Qapacm3btw",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/5Qapacm3btw",
+      "title": "〖知らないと危険〗体積比は3種類だけ。これ知らずに空間ベクトルやるのはヤバい。",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-vectors-unit",
+          "name": "ベクトル"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-vectors",
+          "title": "オモワカ｜ベクトル"
+        }
+      ]
+    },
+    {
+      "videoId": "vk2DlPLgH9E",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/vk2DlPLgH9E",
+      "title": "〖斜交座標〗Pの存在範囲を最短で理解する｜OP=sOA+tOB を図で完全理解",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-vectors-unit",
+          "name": "ベクトル"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-vectors",
+          "title": "オモワカ｜ベクトル"
+        }
+      ]
+    },
+    {
+      "videoId": "ENnsfyWcwZ4",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/ENnsfyWcwZ4",
+      "title": "コレだけで解けるベクトル【ベクトルが面白いほどわかる】",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-vectors-unit",
+          "name": "ベクトル"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-vectors",
+          "title": "オモワカ｜ベクトル"
+        }
+      ]
+    },
+    {
+      "videoId": "jzAw4thGvJw",
+      "durationSeconds": null,
+      "source": null,
+      "sourceUrl": null,
+      "sourceVideoId": null,
+      "verifiedAt": null,
+      "reviewedAt": null,
+      "refreshBy": null,
+      "status": "missing",
+      "lastAttemptStatus": null,
+      "failureReason": null,
+      "verificationIssue": null,
+      "metadataRef": "durations.json#/videos/jzAw4thGvJw",
+      "title": "複素数平面が苦手な受験生へ！６０分で得点源に変える究極講義【複素数平面の基礎が面白いほどわかる】",
+      "subjects": [
+        "mathematics"
+      ],
+      "units": [
+        {
+          "id": "omowaka-complex-unit",
+          "name": "複素数平面"
+        }
+      ],
+      "series": [
+        {
+          "id": "omowaka-complex",
+          "title": "オモワカ｜複素数平面"
         }
       ]
     }

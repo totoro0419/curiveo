@@ -47,6 +47,69 @@
       "subjectId": "mathematics",
       "level": "高校・大学受験",
       "sourceUrl": "https://www.youtube.com/playlist?list=PLcsZc78vRPldNDB2I46XNSal1NKsYm0L-"
+    },
+    {
+      "id": "omowaka-probability",
+      "title": "オモワカ｜確率",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学A",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-statistics",
+      "title": "オモワカ｜統計的な推測",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学B",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-expressions",
+      "title": "オモワカ｜式と証明",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学Ⅱ",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-exam",
+      "title": "オモワカ｜共通テスト数学",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "総復習・入試",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-integrals",
+      "title": "オモワカ｜積分法",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学Ⅲ",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-vectors",
+      "title": "オモワカ｜ベクトル",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
+    },
+    {
+      "id": "omowaka-complex",
+      "title": "オモワカ｜複素数平面",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "sourceUrl": "https://www.youtube.com/@omowaka",
+      "coverage": "確認できた公開授業を単元別に整理。公式プレイリスト順ではなく暫定の学習順。全件再生未検査。"
     }
   ],
   "videos": [
@@ -1989,6 +2052,265 @@
       "watchUrl": "https://www.youtube.com/watch?v=XabGORZsHX4",
       "verifiedAt": "2026-10-12",
       "curriculumStatus": "unspecified"
+    },
+    {
+      "id": "eIYlKiamqD4",
+      "title": "〖共テ直前〗確率が不安な人へ。50分で基礎から条件付き確率まで完全攻略",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学A",
+      "unit": "確率",
+      "unitId": "omowaka-probability-unit",
+      "unitIds": [
+        "omowaka-probability-unit"
+      ],
+      "seriesIds": [
+        "omowaka-probability"
+      ],
+      "order": 1,
+      "role": "reinforcement",
+      "sourceUrl": "https://www.youtube.com/watch?v=eIYlKiamqD4",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/eIYlKiamqD4/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/eIYlKiamqD4/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "yfJp4xzLqQk",
+      "title": "〖共テ数学〗統計は捨てなくていい。たった５３分で全パターンを完全攻略する動画。",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学B",
+      "unit": "統計的な推測",
+      "unitId": "omowaka-statistics-unit",
+      "unitIds": [
+        "omowaka-statistics-unit"
+      ],
+      "seriesIds": [
+        "omowaka-statistics"
+      ],
+      "order": 1,
+      "role": "exam",
+      "sourceUrl": "https://www.youtube.com/watch?v=yfJp4xzLqQk",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/yfJp4xzLqQk/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/yfJp4xzLqQk/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "92E9AILk1T0",
+      "title": "〖基礎編〗脱・丸暗記！？部分分数分解、なぜこの形になるか説明できますか？",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学Ⅱ",
+      "unit": "式と証明",
+      "unitId": "omowaka-expressions-unit",
+      "unitIds": [
+        "omowaka-expressions-unit"
+      ],
+      "seriesIds": [
+        "omowaka-expressions"
+      ],
+      "order": 1,
+      "role": "core",
+      "sourceUrl": "https://www.youtube.com/watch?v=92E9AILk1T0",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/92E9AILk1T0/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/92E9AILk1T0/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "aL3s-K-dIfM",
+      "title": "折れ線の最小値〖共通テスト頻出問題〗",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "総復習・入試",
+      "unit": "共通テスト数学",
+      "unitId": "omowaka-exam-unit",
+      "unitIds": [
+        "omowaka-exam-unit"
+      ],
+      "seriesIds": [
+        "omowaka-exam"
+      ],
+      "order": 1,
+      "role": "exam",
+      "sourceUrl": "https://www.youtube.com/watch?v=aL3s-K-dIfM",
+      "evidenceUrl": "https://www.youtube.com/watch?v=aL3s-K-dIfM",
+      "verification": "verified",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://www.youtube.com/watch?v=aL3s-K-dIfM。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "-l5OWGbDsaI",
+      "title": "〖標準編〗受験で差がつく積分方程式。変数型と定数型を“ひとつのストーリー”で理解する〖数Ⅲの積分法が面白いほどわかる〗",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学Ⅲ",
+      "unit": "積分法",
+      "unitId": "omowaka-integrals-unit",
+      "unitIds": [
+        "omowaka-integrals-unit"
+      ],
+      "seriesIds": [
+        "omowaka-integrals"
+      ],
+      "order": 1,
+      "role": "reinforcement",
+      "sourceUrl": "https://www.youtube.com/watch?v=-l5OWGbDsaI",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/-l5OWGbDsaI/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/-l5OWGbDsaI/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "5Qapacm3btw",
+      "title": "〖知らないと危険〗体積比は3種類だけ。これ知らずに空間ベクトルやるのはヤバい。",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "unit": "ベクトル",
+      "unitId": "omowaka-vectors-unit",
+      "unitIds": [
+        "omowaka-vectors-unit"
+      ],
+      "seriesIds": [
+        "omowaka-vectors"
+      ],
+      "order": 1,
+      "role": "reinforcement",
+      "sourceUrl": "https://www.youtube.com/watch?v=5Qapacm3btw",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/5Qapacm3btw/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/5Qapacm3btw/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "vk2DlPLgH9E",
+      "title": "〖斜交座標〗Pの存在範囲を最短で理解する｜OP=sOA+tOB を図で完全理解",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "unit": "ベクトル",
+      "unitId": "omowaka-vectors-unit",
+      "unitIds": [
+        "omowaka-vectors-unit"
+      ],
+      "seriesIds": [
+        "omowaka-vectors"
+      ],
+      "order": 2,
+      "role": "reinforcement",
+      "sourceUrl": "https://www.youtube.com/watch?v=vk2DlPLgH9E",
+      "evidenceUrl": "https://yutura.net/channel/95980/video/vk2DlPLgH9E/",
+      "verification": "needs-review",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://yutura.net/channel/95980/video/vk2DlPLgH9E/。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "ENnsfyWcwZ4",
+      "title": "コレだけで解けるベクトル【ベクトルが面白いほどわかる】",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "unit": "ベクトル",
+      "unitId": "omowaka-vectors-unit",
+      "unitIds": [
+        "omowaka-vectors-unit"
+      ],
+      "seriesIds": [
+        "omowaka-vectors"
+      ],
+      "order": 3,
+      "role": "reinforcement",
+      "sourceUrl": "https://www.youtube.com/watch?v=ENnsfyWcwZ4",
+      "evidenceUrl": "https://www.youtube.com/watch?v=ENnsfyWcwZ4",
+      "verification": "verified",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://www.youtube.com/watch?v=ENnsfyWcwZ4。全内容・埋め込み再生未確認。"
+    },
+    {
+      "id": "jzAw4thGvJw",
+      "title": "複素数平面が苦手な受験生へ！６０分で得点源に変える究極講義【複素数平面の基礎が面白いほどわかる】",
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "unit": "複素数平面",
+      "unitId": "omowaka-complex-unit",
+      "unitIds": [
+        "omowaka-complex-unit"
+      ],
+      "seriesIds": [
+        "omowaka-complex"
+      ],
+      "order": 1,
+      "role": "core",
+      "sourceUrl": "https://www.youtube.com/watch?v=jzAw4thGvJw",
+      "evidenceUrl": "https://www.youtube.com/watch?v=jzAw4thGvJw",
+      "verification": "verified",
+      "curriculum": "unverified",
+      "durationSeconds": null,
+      "uploaderName": "高校数学が面白いほどわかる",
+      "youtubeChannelId": "UCyFkMK_Zmr3KPSEO5KyITOQ",
+      "classificationEvidence": "公開動画タイトル・投稿元に基づく単元分類。出典: https://www.youtube.com/watch?v=jzAw4thGvJw。全内容・埋め込み再生未確認。",
+      "chapters": [
+        {
+          "title": "複素数平面とxy平面の関係",
+          "startSeconds": 0
+        },
+        {
+          "title": "極形式",
+          "startSeconds": 619
+        },
+        {
+          "title": "点aを中心とする回転相似変換",
+          "startSeconds": 1185
+        },
+        {
+          "title": "３点が一直線上にある条件・垂直条件",
+          "startSeconds": 2001
+        },
+        {
+          "title": "ド・モアブルの定理",
+          "startSeconds": 2232
+        },
+        {
+          "title": "複素数のn乗根",
+          "startSeconds": 2657
+        },
+        {
+          "title": "垂直二等分線・円の方程式",
+          "startSeconds": 2996
+        },
+        {
+          "title": "軌跡",
+          "startSeconds": 3361
+        }
+      ]
     }
   ],
   "collectionNotes": {
@@ -2024,5 +2346,78 @@
       }
     ],
     "pending": []
-  }
+  },
+  "channels": [
+    {
+      "id": "omowaka",
+      "name": "高校数学が面白いほどわかる",
+      "url": "https://www.youtube.com/@omowaka",
+      "description": "オモワカ：高校数学の解法・思考過程の体系的な理解"
+    }
+  ],
+  "units": [
+    {
+      "id": "omowaka-probability-unit",
+      "subjectId": "mathematics",
+      "level": "数学A",
+      "field": "数学A",
+      "name": "確率",
+      "order": 205
+    },
+    {
+      "id": "omowaka-statistics-unit",
+      "subjectId": "mathematics",
+      "level": "数学B",
+      "field": "数学B",
+      "name": "統計的な推測",
+      "order": 206
+    },
+    {
+      "id": "omowaka-expressions-unit",
+      "subjectId": "mathematics",
+      "level": "数学Ⅱ",
+      "field": "数学Ⅱ",
+      "name": "式と証明",
+      "order": 207
+    },
+    {
+      "id": "omowaka-exam-unit",
+      "subjectId": "mathematics",
+      "level": "総復習・入試",
+      "field": "総復習・入試",
+      "name": "共通テスト数学",
+      "order": 208
+    },
+    {
+      "id": "omowaka-integrals-unit",
+      "subjectId": "mathematics",
+      "level": "数学Ⅲ",
+      "field": "数学Ⅲ",
+      "name": "積分法",
+      "order": 209
+    },
+    {
+      "id": "omowaka-vectors-unit",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "field": "数学C",
+      "name": "ベクトル",
+      "order": 210
+    },
+    {
+      "id": "omowaka-complex-unit",
+      "subjectId": "mathematics",
+      "level": "数学C",
+      "field": "数学C",
+      "name": "複素数平面",
+      "order": 211
+    }
+  ],
+  "gaps": [
+    {
+      "channelId": "omowaka",
+      "subjectId": "mathematics",
+      "reason": "公開授業のうち動画IDを確認できた9本を先行収録。公式プレイリスト全件・埋め込み可否・正確な再生時間は未確認。メンバー限定動画・勉強法・Shortsは対象外。"
+    }
+  ]
 }
