@@ -378,8 +378,7 @@ export function YouTubePlayer({
         iframe.allowFullscreen = true;
         const params = new URLSearchParams({
           enablejsapi: "1",
-          // The official IFrame API cannot set playback quality. Expose the native menu instead.
-          controls: preferencesRef.current.qualityMenuEnabled ? "1" : "0",
+          controls: "0",
           playsinline: "1",
           autoplay: "0",
           start: String(Math.floor(Math.max(0, pendingSeek.current ?? 0))),
@@ -824,7 +823,6 @@ export function YouTubePlayer({
       )}
       <div className="player-footer">
         <span>再生位置は自動保存</span>
-        {playerPreferences.qualityMenuEnabled && <span>画質：映像内の歯車から変更</span>}
       </div>
     </div>
   );

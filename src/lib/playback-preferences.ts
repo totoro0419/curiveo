@@ -11,14 +11,12 @@ export interface PlaybackPreferences {
   rate: number;
   captionsEnabled: boolean;
   captionLanguage: CaptionLanguage;
-  qualityMenuEnabled: boolean;
 }
 
 export const DEFAULT_PLAYBACK_PREFERENCES: PlaybackPreferences = {
   rate: 1,
   captionsEnabled: false,
   captionLanguage: "ja",
-  qualityMenuEnabled: true,
 };
 
 const STORAGE_KEY = "curiveo-playback-preferences-v1";
@@ -47,7 +45,6 @@ export function readPlaybackPreferences(): PlaybackPreferences {
         stored.captionLanguage === "ja" || stored.captionLanguage === "en"
           ? stored.captionLanguage
           : legacyLanguage,
-      qualityMenuEnabled: stored.qualityMenuEnabled !== false,
     };
   } catch {
     return { ...DEFAULT_PLAYBACK_PREFERENCES };
@@ -60,7 +57,6 @@ export function savePlaybackPreferences(value: PlaybackPreferences): boolean {
     rate: PLAYBACK_RATES.some((rate) => rate === value.rate) ? value.rate : 1,
     captionsEnabled: value.captionsEnabled === true,
     captionLanguage: value.captionLanguage === "en" ? "en" : "ja",
-    qualityMenuEnabled: value.qualityMenuEnabled !== false,
   };
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(safe));
