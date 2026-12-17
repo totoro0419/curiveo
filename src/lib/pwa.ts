@@ -36,7 +36,12 @@ export const getPwaSnapshot = () => snapshot;
 export const getPwaServerSnapshot = () => initialSnapshot;
 export function subscribePwa(listener: () => void) { subscribers.add(listener); return () => { subscribers.delete(listener); }; }
 export function registerUpdateGuard(handler: () => Promise<void>) { updateGuards.add(handler); return () => { updateGuards.delete(handler); }; }
-function updateWaiting() { patch({ updateAvailable: Boolean(registration?.waiting) || reloadNeeded }); }
+function updateWaiting() {
+  patch({ updateAvailable: Boolean(registration?.waiting) || reloadNeeded });
+  if (snapshot.updateAvailable && !snapshot.applying) {
+    queueMicrotask(() => { if (!snapshot.applying && snapshot.updateAvailable) void applyPwaUpdate().catch(() => {}); });
+  }
+}
 
 async function refreshOfflineStatus() {
   const requestId = ++statusRequest;
@@ -144,6 +149,8 @@ export function initializePwa(): void {
   if (initialized || typeof window === 'undefined') return;
   initialized = true;
   if (!('serviceWorker' in navigator) || !env.PROD) return;
+  window.addEventListener('focus', () => { void checkPwaUpdate().catch(() => {}); });
+  window.addEventListener('online', () => { void checkPwaUpdate().catch(() => {}); });
   registrationPromise = registerWorker().catch(error => { initialized = false; registrationPromise = undefined; patch({ error: errorMessage(error), offlineReady: false }); return undefined; });
 }
 export async function installPwa(): Promise<void> {
