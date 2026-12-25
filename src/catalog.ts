@@ -1,6 +1,8 @@
+import { addJukenmemo } from "./jukenmemo";
 import raw from "./data/catalog.json";
 import type { Catalog, Video, LearningRecord, Series, SubjectId } from "./types";
 export const catalog = raw as Catalog;
+addJukenmemo(catalog);
 export const videoMap = new Map(catalog.videos.map((v) => [v.id, v]));
 export const unitMap = new Map(catalog.units.map((u) => [u.id, u]));
 export const seriesMap = new Map(catalog.series.map((s) => [s.id, s]));
