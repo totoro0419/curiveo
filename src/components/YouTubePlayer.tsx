@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import {
   ExternalLink,
+  Settings,
   Maximize,
   Minimize,
   Pause,
@@ -13,6 +14,13 @@ import {
 import type { LearningPatch, LearningRecord, Video } from "../types";
 import { registerUpdateGuard } from "../lib/pwa";
 import { readPlaybackPreferences, savePlaybackPreferences } from "../lib/playback-preferences";
+
+// YouTube reports quality tiers, not the decoded frame dimensions.
+const qualityLabels = new Map([
+  ["tiny", "144p"], ["small", "240p"], ["medium", "360p"], ["large", "480p"],
+  ["hd720", "720p"], ["hd1080", "1080p"], ["hd1440", "1440p"],
+  ["hd2160", "2160p"], ["hd2880", "2880p"], ["hd4320", "4320p"],
+]);
 
 interface Player {
   destroy(): void;
@@ -154,6 +162,7 @@ export function YouTubePlayer({
   const [playerPreferences, setPlayerPreferences] = useState(readPlaybackPreferences);
   const preferencesRef = useRef(playerPreferences);
   preferencesRef.current = playerPreferences;
+  const [quality, setQuality] = useState("");
   const [playback, setPlayback] = useState(initialPlayback);
   const [seekPreview, setSeekPreview] = useState<number | null>(null);
   const [state, setState] = useState<"loading" | "ready" | "error">("loading");
@@ -207,6 +216,7 @@ export function YouTubePlayer({
     }
     pendingSeek.current = initialSeekRef.current ?? positionRef.current;
     setState("loading");
+    setQuality("");
     setError("");
     setNotice("");
     setSaveError("");
@@ -378,7 +388,8 @@ export function YouTubePlayer({
         iframe.allowFullscreen = true;
         const params = new URLSearchParams({
           enablejsapi: "1",
-          controls: "0",
+          // Manual quality selection is only available inside the YouTube controls.
+          controls: "1",
           playsinline: "1",
           autoplay: "0",
           start: String(Math.floor(Math.max(0, pendingSeek.current ?? 0))),
@@ -461,6 +472,9 @@ export function YouTubePlayer({
               if (event.data === 2) persistQuietly();
               if (event.data === 1 || event.data === 5) applyPreferredRate();
               syncControls();
+            },
+            onPlaybackQualityChange: (event: { data: string }) => {
+              if (!disposed) setQuality(qualityLabels.get(event.data) ?? "");
             },
             onPlaybackRateChange: syncControls,
             onAutoplayBlocked: () => {
@@ -822,6 +836,10 @@ export function YouTubePlayer({
         </p>
       )}
       <div className="player-footer">
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 4 }}>
+          {quality && <strong>{quality}</strong>}
+          動画内の<Settings size={13} aria-label="設定" />から画質を変更
+        </span>
         <span>再生位置は自動保存</span>
       </div>
     </div>
