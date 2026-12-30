@@ -1,8 +1,10 @@
+import { addMorite2 } from "./morite2";
 import { addJukenmemo } from "./jukenmemo";
 import raw from "./data/catalog.json";
 import type { Catalog, Video, LearningRecord, Series, SubjectId } from "./types";
 export const catalog = raw as Catalog;
 addJukenmemo(catalog);
+addMorite2(catalog);
 export const videoMap = new Map(catalog.videos.map((v) => [v.id, v]));
 export const unitMap = new Map(catalog.units.map((u) => [u.id, u]));
 export const seriesMap = new Map(catalog.series.map((s) => [s.id, s]));
@@ -47,6 +49,7 @@ const searchIndex = new Map(
         v.topic,
         ...v.unitIds.flatMap(id=>unitMap.get(id)?.path||[]),
         channelMap.get(v.channelId)?.name,
+        v.channelId === "morite2" ? "森鉄 森田鉄也" : "",
         ...v.seriesIds.map((id) => seriesMap.get(id)?.title),
         roleLabels[v.role],
       ].join(" "),

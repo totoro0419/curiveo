@@ -41,11 +41,22 @@ const {routeSequence,catalog:appCatalog}=await loadTs('src/catalog.ts');
 const byId=new Map(appCatalog.videos.map(v=>[v.id,v]));
 assert.equal(byId.size,appCatalog.videos.length);
 for(const v of appCatalog.videos.filter(v=>!unique.has(v.id))){
- assert.equal(v.channelId,'jukenmemo');
+ assert.ok(['jukenmemo','morite2'].includes(v.channelId));
  assert.ok(Number.isSafeInteger(v.durationSeconds)&&v.durationSeconds>0);
  index[v.id]=v.durationSeconds;
  statuses[v.id]='playlist';
 }
+const grammar=appCatalog.series.find(s=>s.id==='morite2-basic-grammar');
+assert.equal(grammar.videoIds.length,10);
+const lessons=grammar.videoIds.map(id=>byId.get(id));
+assert.equal(totalDuration(lessons).seconds,68679);
+lessons.forEach((v,i)=>{
+ assert.equal(v.order,i+1);
+ assert.equal(v.subjectId,'english');
+ assert.equal(v.channelId,'morite2');
+ assert.ok(v.seriesIds.includes(grammar.id));
+ assert.ok(v.unitIds.every(id=>appCatalog.units.some(u=>u.id===id&&u.subjectId==='english')));
+});
 const groups=[];
 const check=(kind,id,title,videoIds,subjectId=null)=>{
  const dedup=[...new Set(videoIds)];assert.ok(dedup.every(id=>byId.has(id)));
